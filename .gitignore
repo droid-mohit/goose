@@ -1,0 +1,39 @@
+# Local data files
+downloads/
+local_scripts/*
+data/*
+
+# Linter
+.ruff*
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv*
+venv*
+
+# Environment variables
+*.env
+
+# IDE and editor files
+.idea
+*.DS_Store
+
+# Folders for inputs-outputs
+pipeline/input_files/
+pipeline/output_files/
+
+# Custom ignore files
+scripted_workflow/output
+
+/captured_audio
+
+suggestions.txt
+transcript.txt

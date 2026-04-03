@@ -1,0 +1,15 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+.env
+.env.*
+!.env.example
+node_modules
+frontend-app
+captured_audio/
+fluentd/
+*.sqlite3
+.vscode
+.idea

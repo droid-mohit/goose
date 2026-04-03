@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Goose",
+  "version": "0.1.0",
+  "description": "Real-time conversation coaching overlay",
+  "permissions": [
+    "tabCapture",
+    "activeTab",
+    "offscreen"
+  ],
+  "action": {
+    "default_title": "Goose"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
