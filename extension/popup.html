@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Goose</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="logo">
+        <span class="title">goose</span>
+      </div>
+      <div id="status" class="status offline">OFFLINE</div>
+    </header>
+
+    <div id="transcript" class="transcript">
+      <div id="placeholder" class="placeholder">Ready when you are</div>
+    </div>
+
+    <div id="intent-bar" class="intent-bar" style="display:none;">
+      <span class="intent-label">INTENT</span>
+      <span id="intent-text" class="intent-value"></span>
+    </div>
+
+    <button id="btn-start" class="btn btn-start">START</button>
+    <button id="btn-stop" class="btn btn-stop" style="display:none;">STOP</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
